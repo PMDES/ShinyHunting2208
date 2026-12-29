@@ -35,7 +35,7 @@ class $modify(HookedPauseLayer, PauseLayer) {
 				}
 			);
             m_fields->m_leaveAutohuntBtn = leaveAutoHuntBtn;
-            auto menu = m_mainLayer->getChildByID("right-button-menu");
+            auto menu = this->getChildByID("right-button-menu");
             menu->addChild(leaveAutoHuntBtn);
             menu->updateLayout();
         }
@@ -56,7 +56,7 @@ class $modify(HookedPauseLayer, PauseLayer) {
             shinyOdds->setColor({ 255, 255, 0 });
         }
 
-        auto background = m_mainLayer->getChildByID("background");
+        auto background = this->getChildByID("background");
         shinyOdds->setPosition(20, 0);
         auto anchorX = 0.f;
         auto anchorY = 0.f;

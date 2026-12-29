@@ -46,7 +46,7 @@ class $modify(HookedPlayLayer, PlayLayer) {
 	};
 	
 	float getHueShiftForLevel();
-	bool init(GJGameLevel* level, bool dontCreateObjects);
+	bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects);
 	float getOddsPercent();
 	void resetLevel();
 	void playEndAnimationToPos(CCPoint position);

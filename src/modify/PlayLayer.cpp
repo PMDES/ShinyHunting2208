@@ -31,14 +31,14 @@ float HookedPlayLayer::getHueShiftForLevel() {
 }
 
 
-bool HookedPlayLayer::init(GJGameLevel* level, bool dontCreateObjects) {
+bool HookedPlayLayer::init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
     if (level->getUserFlag("shiny-replay"_spr)) {
         m_fields->m_shinyReplay = true;
         level->setUserFlag("shiny-replay"_spr, false);
     }
 
     
-    if (!PlayLayer::init(level, dontCreateObjects)) return false;
+    if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
     m_fields->m_inlineBonus = Mod::get()->getSettingValue<std::string>("bonus-style") == "/x%";
 
     // ShinySaveManager::get()->updateShinyCompletions(level);
