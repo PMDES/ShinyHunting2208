@@ -1,0 +1,29 @@
+name: Build Shiny Hunting for GD 2.2081
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "**"
+
+jobs:
+  build-windows:
+    name: Build Windows Mod
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build Geode mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: given
+          target: Win64
+
+      - name: Upload compiled mod
+        uses: actions/upload-artifact@v7
+        with:
+          name: ShinyHunting-Windows
+          path: ${{ steps.build.outputs.build-output }}

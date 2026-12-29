@@ -1,144 +1,156 @@
 {
-	"geode": "5.11.2",
-	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
-	},
-	"id": "ziegenhainy.shiny-hunting",
-	"name": "Shiny Hunting",
-	"version": "v1.0.0-beta.20",
-	"developer": "Ziegenhainy",
-	"description": "Shiny hunt levels, like in pokemon!",
-	"links": {
-		"community": "https://discord.gg/kQ2k7paya5"
-	},
-	"tags": [
-		"gameplay",
-		"offline",
-		"content"
-	],
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	},
-	"resources": {
-		"spritesheets": {
-			"ShinySheet": [
-				"resources/misc/*.png"
-			],
-			"ShinyDiff": [
-				"resources/difficulties/*.png"
-			]
-		},
-		"files": [
-			"resources/misc/*.ogg"
-		]
-	},
-	"settings": {
-		"visual-settings": {
-			"type": "title",
-			"name": "Visuals"
-		},
-		"disable-particles": {
-			"type": "bool",
-			"name": "Disable particles",
-			"default": false,
-			"description": "Disables the particle effect for shiny attempts"
-		},
-		"disable-tint": {
-			"type": "bool",
-			"name": "Disable Color Tint",
-			"default": false,
-			"description": "Disables the color tint effect for shiny attempts"
-		},
-		"odds-settings": {
-			"type": "title",
-			"name": "odds display"
-		},
-		"show-odds": {
-			"type": "bool",
-			"name": "Show Shiny Odds in Pause Menu",
-			"default": true,
-			"description": "Shows current shiny odds in the pause menu, which changes based on your current chain"
-		},
-		"show-odds-ingame": {
-			"type": "bool",
-			"name": "Show Shiny Odds ingame",
-			"default": true,
-			"description": "Shows current shiny odds while playing the level, if a chain is active"
-		},
-		"odds-font": {
-			"type": "string",
-			"name": "Shiny Odds ingame font",
-			"default": "Pusab",
-			"one-of": ["Small Font", "Gold Pusab", "Pusab"],
-			"description": "The font to use for ingame shiny odds. Does not affect the pause menu."
-		},
-		"odds-fade": {
-			"type": "bool",
-			"name": "Fade out odds",
-			"default": false,
-			"description": "Fades out the ingame odds label after 5 seconds"
-		},
-		"odds-position": {
-			"type": "string",
-			"name": "Shiny Odds Position",
-			"default": "bottom-left",
-			"one-of": ["bottom-left", "top-left", "bottom-right", "top-right"]
-		},
-		"bonus-settings": {
-			"type": "title",
-			"name": "bonus rolls"
-		},
-		"bonus-style": {
-			"type": "string",
-			"name": "Bonus Roll Display",
-			"default": "Die at x%",
-			"one-of": ["Die at x%", "/x%"]
-		},
-		"no-bonus": {
-			"type": "bool",
-			"name": "Disable Bonus Rolls",
-			"default": false,
-			"description": "Disables bonus rolls, where you die at a certain % to get better odds. Bonus Rolls are reccomended for shiny-hunting, so this setting is designed for <cd>casual play</c>"
-		},
-		"shiny-disablers": {
-			"type": "title",
-			"name": "Shiny Toggles"
-		},
-		"leaderboard-safety": {
-			"type": "bool",
-			"name": "Leaderboard Safety",
-			"default": false,
-			"description": "Disables shinies if you haven't beaten the level. Changing a levels visuals is against leaderboard rules, so beating the level for the first time as a shiny is technically banned."
-		},
-		"disable-shiny": {
-			"type": "bool",
-			"name": "Disable Shiny Hunting",
-			"default": false,
-			"description": "Disables Shiny Hunting entirely. You can still replay shinies and view your collected shinies"
-		},
-		"disable-autohunt": {
-			"type": "bool",
-			"name": "Disable Autohunt button",
-			"default": false,
-			"description": "Disables the button to enable autohunt at the end of a level. Note that Autohunt has to be manually activated anyway, this setting just turns off the button for it"
-		},
-		"disable-shiny-count": {
-			"type": "bool",
-			"name": "Disable Shiny Count on Profiles",
-			"default": false
-		},
-		"misc-settings": {
-			"type": "title",
-			"name": "miscellaneous settings"
-		},
-		"no-fixed-camera-on-reset": {
-			"type": "bool",
-			"name": "Don't fix camera after level complete",
-			"default": true,
-			"description": "When restarting from the level complete screen, the game freezes the camera for a bit like it does when entering the level for the first time. This can be annoying for levels that start with a hard click, so this mod removes that by default."
-		}
-	}
+    "geode": "5.11.2",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "ziegenhainy.shiny-hunting",
+    "name": "Shiny Hunting",
+    "version": "v1.0.0-beta.20",
+    "developer": "Ziegenhainy",
+    "description": "Shiny hunt levels, like in pokemon!",
+    "links": {
+        "community": "https://discord.gg/kQ2k7paya5"
+    },
+    "tags": [
+        "gameplay",
+        "offline",
+        "content"
+    ],
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "resources": {
+        "spritesheets": {
+            "ShinySheet": [
+                "resources/misc/*.png"
+            ],
+            "ShinyDiff": [
+                "resources/difficulties/*.png"
+            ]
+        },
+        "files": [
+            "resources/misc/*.ogg"
+        ]
+    },
+    "settings": {
+        "visual-settings": {
+            "type": "title",
+            "name": "Visuals"
+        },
+        "disable-particles": {
+            "type": "bool",
+            "name": "Disable particles",
+            "default": false,
+            "description": "Disables the particle effect for shiny attempts"
+        },
+        "disable-tint": {
+            "type": "bool",
+            "name": "Disable Color Tint",
+            "default": false,
+            "description": "Disables the color tint effect for shiny attempts"
+        },
+        "odds-settings": {
+            "type": "title",
+            "name": "odds display"
+        },
+        "show-odds": {
+            "type": "bool",
+            "name": "Show Shiny Odds in Pause Menu",
+            "default": true,
+            "description": "Shows current shiny odds in the pause menu, which changes based on your current chain"
+        },
+        "show-odds-ingame": {
+            "type": "bool",
+            "name": "Show Shiny Odds ingame",
+            "default": true,
+            "description": "Shows current shiny odds while playing the level, if a chain is active"
+        },
+        "odds-font": {
+            "type": "string",
+            "name": "Shiny Odds ingame font",
+            "default": "Pusab",
+            "one-of": [
+                "Small Font",
+                "Gold Pusab",
+                "Pusab"
+            ],
+            "description": "The font to use for ingame shiny odds. Does not affect the pause menu."
+        },
+        "odds-fade": {
+            "type": "bool",
+            "name": "Fade out odds",
+            "default": false,
+            "description": "Fades out the ingame odds label after 5 seconds"
+        },
+        "odds-position": {
+            "type": "string",
+            "name": "Shiny Odds Position",
+            "default": "bottom-left",
+            "one-of": [
+                "bottom-left",
+                "top-left",
+                "bottom-right",
+                "top-right"
+            ]
+        },
+        "bonus-settings": {
+            "type": "title",
+            "name": "bonus rolls"
+        },
+        "bonus-style": {
+            "type": "string",
+            "name": "Bonus Roll Display",
+            "default": "Die at x%",
+            "one-of": [
+                "Die at x%",
+                "/x%"
+            ]
+        },
+        "no-bonus": {
+            "type": "bool",
+            "name": "Disable Bonus Rolls",
+            "default": false,
+            "description": "Disables bonus rolls, where you die at a certain % to get better odds. Bonus Rolls are reccomended for shiny-hunting, so this setting is designed for <cd>casual play</c>"
+        },
+        "shiny-disablers": {
+            "type": "title",
+            "name": "Shiny Toggles"
+        },
+        "leaderboard-safety": {
+            "type": "bool",
+            "name": "Leaderboard Safety",
+            "default": false,
+            "description": "Disables shinies if you haven't beaten the level. Changing a levels visuals is against leaderboard rules, so beating the level for the first time as a shiny is technically banned."
+        },
+        "disable-shiny": {
+            "type": "bool",
+            "name": "Disable Shiny Hunting",
+            "default": false,
+            "description": "Disables Shiny Hunting entirely. You can still replay shinies and view your collected shinies"
+        },
+        "disable-autohunt": {
+            "type": "bool",
+            "name": "Disable Autohunt button",
+            "default": false,
+            "description": "Disables the button to enable autohunt at the end of a level. Note that Autohunt has to be manually activated anyway, this setting just turns off the button for it"
+        },
+        "disable-shiny-count": {
+            "type": "bool",
+            "name": "Disable Shiny Count on Profiles",
+            "default": false
+        },
+        "misc-settings": {
+            "type": "title",
+            "name": "miscellaneous settings"
+        },
+        "no-fixed-camera-on-reset": {
+            "type": "bool",
+            "name": "Don't fix camera after level complete",
+            "default": true,
+            "description": "When restarting from the level complete screen, the game freezes the camera for a bit like it does when entering the level for the first time. This can be annoying for levels that start with a hard click, so this mod removes that by default."
+        }
+    }
 }
